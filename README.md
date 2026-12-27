@@ -1,5 +1,7 @@
 # Ceedd — Portfolio
 
+Live site: https://victorchinedum1.github.io/ceedd-portfolio/
+
 Personal portfolio website for Victor Chinedu Molokwu (Ceedd): research interests, featured builds, and selected projects.
 
 - GitHub: https://github.com/VictorChinedum1
